@@ -6,6 +6,10 @@ In these examples, replace `beta` with whichever index you're interested in.
 
     GET    /beta/_stats 
 
+**Get count of documents**
+
+    POST   /beta/_count
+
 **Get a specific doc by ID**
 
     GET    /beta/_doc/896f9132-8b1f-44cd-91f3-2423311668f2
