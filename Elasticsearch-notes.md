@@ -1,5 +1,3 @@
-# Elasticsearch notes #
-
 In these examples, replace `beta` with whichever index you're interested in.
 
 **Get statistics about an index**
